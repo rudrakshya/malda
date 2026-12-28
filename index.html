@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>GTA মালদা · GTA Malda</title>
+    <meta name="description" content="A free game in the real streets of English Bazar, Malda. Drive a toto, deliver mangoes, chase a sweet thief over the Mahananda. Nothing to install." />
+    <meta name="theme-color" content="#1b1712" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GTA মালদা" />
+    <meta property="og:description" content="A free game in the real streets of English Bazar, Malda. Nothing to install." />
+    <meta property="og:image" content="https://rudrakshya.github.io/malda/preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A turquoise toto at Rathbari More, under the flyover" />
+    <meta property="og:url" content="https://rudrakshya.github.io/malda/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-D9RxurJd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BCOrGPBN.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="load"><p lang="bn">GTA মালদা</p><p id="load-sub" lang="bn">আমের শহর</p><div id="track"><i id="load-bar"></i></div><p id="load-text" role="status">Opening the map</p></div>
+    <figure id="map"><canvas aria-hidden="true"></canvas><figcaption id="facing"></figcaption></figure>
+    <div id="place" aria-live="polite"><strong id="place-bn" lang="bn"></strong><span id="place-en"></span></div>
+    <div id="status"><div id="purse"><strong id="money">₹0</strong><span id="rank" lang="bn"></span><i id="rank-bar"><i></i></i><b id="stars" role="img" aria-label="" hidden></b><i id="health" hidden><i></i></i></div>
+    <div id="aim" hidden><strong id="aim-bn" lang="bn"></strong><span id="aim-en"></span><b id="aim-more"></b></div></div>
+    <div id="caption" hidden><b id="caption-who" lang="bn"></b><p id="caption-text"></p><p id="caption-en" lang="en"></p></div>
+    <div id="ride"><strong id="speed">0</strong><span>km/h</span><b id="ride-bn" lang="bn"></b><i id="worn" role="img" aria-label="Condition" hidden><i></i></i></div>
+    <button type="button" id="use" hidden><kbd>E</kbd> <b id="use-text"></b></button>
+    <div id="stick" aria-hidden="true"><i id="base"><i id="nub"></i></i></div>
+    <button type="button" id="horn" aria-label="Horn">Horn</button><div id="pedals"><button type="button" id="brake">Brake</button><button type="button" id="gas">Go</button></div>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="keys">Menu</button>
+    <div id="keys"><span class="foot"><kbd>W A S D</kbd> walk</span><span class="foot"><kbd>Shift</kbd> run</span><span class="wheels"><kbd>W</kbd> go</span><span class="wheels"><kbd>S</kbd> brake</span><span class="wheels"><kbd>A D</kbd> steer</span><span class="wheels"><kbd>Space</kbd> handbrake</span><span class="wheels"><kbd>H</kbd> horn</span><span class="wheels"><kbd>E</kbd> get out</span><span><kbd>Mouse</kbd> look</span><button type="button" id="camera"><kbd>C</kbd> <b id="camera-text">Through your eyes</b></button><button type="button" id="night"><kbd>N</kbd> <b id="mood">Night</b></button><button type="button" id="sound"><kbd>Q</kbd> <b id="sound-text">Sound off</b></button><button type="button" id="mark-open"><kbd>R</kbd> Mark what's wrong</button><button type="button" id="photo-open"><kbd>F</kbd> Photo</button><button type="button" id="google"><kbd>G</kbd> See it on Google</button><button type="button" id="town-open"><kbd>M</kbd> Map and game</button></div>
+    <div id="town" role="dialog" aria-labelledby="town-title" hidden>
+      <div id="town-view"><canvas id="town-map" aria-label="Map of the town" tabindex="0"></canvas></div>
+      <div id="town-side">
+        <header><h2 id="town-title">Map of Malda</h2><button type="button" id="town-close">Close</button></header>
+        <input id="town-find" type="search" placeholder="Find a place or a road" aria-label="Find a place or a road" autocomplete="off" />
+        <div id="town-kinds" role="group" aria-label="Show"></div>
+        <ul id="town-list"></ul>
+        <section id="town-pick" hidden><strong id="pick-bn" lang="bn"></strong><span id="pick-en"></span><div><button type="button" id="pick-way">Show the way</button><button type="button" id="pick-go">Go there now</button></div></section>
+        <section id="town-you"><p id="you-rank"></p><p id="you-done"></p><label>Subtitles <select id="words"><option value="bn">বাংলা</option><option value="rom">Bangla in English letters</option><option value="en">English</option><option value="both">বাংলা + English</option></select></label><button type="button" id="pin-off">Stop showing the way</button><button type="button" id="credits-open">Credits</button><button type="button" id="give-up">Give up this job</button><button type="button" id="again">Start the game again</button></section>
+      </div>
+    </div>
+    <div id="photo-bar" hidden><p><span class="mouse"><kbd>W A S D</kbd> move <kbd>E</kbd> up <kbd>Q</kbd> down <kbd>Shift</kbd> faster <kbd>Wheel</kbd> zoom <kbd>N</kbd> day or night</span></p><button type="button" id="photo-take"><kbd>Enter</kbd> Take the picture</button><button type="button" id="photo-close"><kbd>F</kbd> Close</button></div>
+    <div id="credits" role="dialog" aria-labelledby="credits-title" hidden><div>
+      <h2 id="credits-title" lang="bn">GTA মালদা</h2>
+      <p>A free game set in English Bazar, Malda, West Bengal. The streets and buildings follow open map data. Every character, shop, advertisement and event is invented, and nothing here speaks for any person, office or company.</p>
+      <p>Made by a fan, for fun. It has no connection with Rockstar Games or Take-Two Interactive, who own Grand Theft Auto.</p>
+      <dl>
+        <dt>Map</dt><dd>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> and <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer">Overture Maps Foundation</a>, with building outlines from Google Open Buildings and Microsoft ML Buildings. The map tiles of this game are offered under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noreferrer">ODbL</a>.</dd>
+        <dt>People</dt><dd><a href="https://github.com/microsoft/Microsoft-Rocketbox" target="_blank" rel="noreferrer">Microsoft Rocketbox</a> (MIT), with sarees, lungis and skin tones added.</dd>
+        <dt>Surfaces</dt><dd><a href="https://polyhaven.com" target="_blank" rel="noreferrer">Poly Haven</a> (CC0).</dd>
+        <dt>Letters</dt><dd>Baloo Da 2, Hind Siliguri, Atma and Galada (SIL Open Font Licence).</dd>
+        <dt>Voices</dt><dd>Computer-made, with ElevenLabs and Sarvam AI. No real person's voice is imitated.</dd>
+        <dt>Built with</dt><dd><a href="https://threejs.org" target="_blank" rel="noreferrer">three.js</a> (MIT).</dd>
+        <dt>Your game</dt><dd>Saved only in this browser. The game collects nothing about you.</dd>
+      </dl>
+      <button type="button" id="credits-close">Close</button></div></div>
+    <p id="travel" role="status"></p>
+    <p id="credit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a>, <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer">Overture Maps Foundation</a>. Shops, advertisements and everyone in the story are invented.</p>
+  </body>
+</html>
